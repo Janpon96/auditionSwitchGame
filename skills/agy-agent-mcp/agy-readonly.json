@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "read_file(*)",
+      "list_dir(*)",
+      "grep(*)",
+      "command(git ls-files*)",
+      "command(git log*)",
+      "command(dir*)",
+      "command(type*)"
+    ]
+  }
+}

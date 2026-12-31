@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "codex-agent": {
+      "command": "C:/Users/Reborn/AppData/Local/Programs/Python/Python310/python.exe",
+      "args": [
+        "C:/Users/Reborn/.claude/mcp/codex-agent/codex_server.py"
+      ]
+    },
+    "agy-agent": {
+      "command": "C:/Users/Reborn/AppData/Local/Programs/Python/Python310/python.exe",
+      "args": [
+        "C:/Users/Reborn/.claude/mcp/agy-agent/agy_server.py"
+      ],
+      "env": {
+        "AGY_ANALYZE_FLAGS": "--mode plan --sandbox",
+        "AGY_EXEC_FLAGS": "--mode accept-edits",
+        "AGY_ANALYZE_SETTINGS": "C:/Users/Reborn/.claude/mcp/agy-agent/agy-readonly.json"
+      }
+    }
+  }
+}
