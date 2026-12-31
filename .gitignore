@@ -1,0 +1,6 @@
+﻿AuditionSwitch/Library
+AuditionSwitch/Logs
+AuditionSwitch/Temp
+AuditionSwitch/Assembly-CSharp.csproj
+*.csproj
+*.sln
